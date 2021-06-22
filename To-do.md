@@ -63,3 +63,11 @@ Well, this point is just to keep improving the documentation and code commenting
 That is a complicated topic, today the launcher is mainly focused on Windows, there's a couple of reasons. The biggest roadblock to making a MacOS version is that I don't own any Apple hardware, so its pretty hard to implement a working version for MacOS or any Apple device.
 
 And the reason for no Linux version is pretty simple, actually i do like Linux a lot, most of the code is actually built and compiled on Linux for Windows. The only reason that's there's no Linux version is that currently this tool is pointless for Linux. Today the only platform that supports Linux natively is Steam, most other games are just standalone executable, so there's really no need for a multi-platform launcher on Linux since there's only one platform. But I plan to make it Linux ready since this status may change in the future.
+
+# Convert this page into issues
+
+The ideal way of doing this is to convert this page into issues of the project.
+
+# Installer
+
+Add support for a Windows installer package
